@@ -46,7 +46,13 @@ Deliver one complete path at a time: validated input to numbered strips, strips 
 ### Phase 4: Release engineering
 
 - [x] Task 7: Add full acceptance/package gate, docs, CI, and release workflow.
-- [ ] Task 8: Run review, fix findings, publish v0.1.0, and verify remote artifacts.
+- [x] Task 8: Run review, fix findings, publish v0.1.0, and verify remote artifacts.
+
+## Release Evidence
+
+- Main CI: https://github.com/KanadeK/repeatcut/actions/runs/32627338875
+- Release workflow: https://github.com/KanadeK/repeatcut/actions/runs/32627420803
+- Release and assets: https://github.com/KanadeK/repeatcut/releases/tag/v0.1.0
 
 ## Risks and Mitigations
 

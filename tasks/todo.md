@@ -9,4 +9,4 @@
 - [x] Docs: README, model, input, architecture, troubleshooting, contributing/security/release.
 - [x] Automation: lint/type/test/demo/package/audit gate, CI, release workflow.
 - [x] Review: correctness, simplicity, architecture, security, performance.
-- [ ] Publish: commits, public remote, CI, v0.1.0 Release, Gmail notice.
+- [x] Publish: commits, public remote, CI, v0.1.0 Release, Gmail notice.
