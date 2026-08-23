@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "project": "Small free-match wall",
+  "unit": "cm",
+  "roll": {
+    "width": 53,
+    "length": 1000,
+    "available": 1,
+    "headAllowance": 0
+  },
+  "pattern": {
+    "match": "random"
+  },
+  "trim": {
+    "top": 5,
+    "bottom": 5
+  },
+  "walls": [
+    {
+      "id": "alcove",
+      "width": 150,
+      "height": 240
+    }
+  ]
+}

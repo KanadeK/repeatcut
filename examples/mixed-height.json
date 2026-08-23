@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "project": "Stair landing mixed heights",
+  "unit": "mm",
+  "roll": {
+    "width": 520,
+    "length": 10000,
+    "available": 4,
+    "headAllowance": 640
+  },
+  "pattern": {
+    "match": "half_drop",
+    "repeat": 640
+  },
+  "trim": {
+    "top": 50,
+    "bottom": 50
+  },
+  "walls": [
+    {
+      "id": "tall-run",
+      "width": 2600,
+      "height": 2700,
+      "startPhase": 0
+    },
+    {
+      "id": "short-run",
+      "width": 1560,
+      "height": 2050,
+      "startPhase": 1
+    }
+  ]
+}

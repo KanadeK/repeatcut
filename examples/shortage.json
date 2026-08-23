@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "project": "Half-drop stock check",
+  "unit": "cm",
+  "roll": {
+    "width": 52,
+    "length": 1000,
+    "available": 2,
+    "headAllowance": 64
+  },
+  "pattern": {
+    "match": "half_drop",
+    "repeat": 64
+  },
+  "trim": {
+    "top": 5,
+    "bottom": 5
+  },
+  "walls": [
+    {
+      "id": "north-wall",
+      "width": 468,
+      "height": 240,
+      "startPhase": 0
+    }
+  ]
+}

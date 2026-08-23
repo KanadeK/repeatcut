@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "project": "Reading nook straight match",
+  "unit": "cm",
+  "roll": {
+    "width": 53,
+    "length": 1000,
+    "available": 3,
+    "headAllowance": 64
+  },
+  "pattern": {
+    "match": "straight",
+    "repeat": 64
+  },
+  "trim": {
+    "top": 5,
+    "bottom": 5
+  },
+  "walls": [
+    {
+      "id": "accent",
+      "width": 310,
+      "height": 248
+    }
+  ]
+}

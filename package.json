@@ -1,0 +1,58 @@
+{
+  "name": "repeatcut",
+  "version": "0.1.0",
+  "description": "Offline, pattern-aware wallpaper strip and roll cutting plans.",
+  "type": "module",
+  "bin": {
+    "repeatcut": "dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "types": "dist/src/index.d.ts",
+  "files": [
+    "dist/src",
+    "examples",
+    "schema",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "node scripts/lint.mjs",
+    "test": "npm run build --silent && node --test \"dist/tests/**/*.test.js\"",
+    "demo": "npm run build --silent && node scripts/acceptance.mjs",
+    "assets": "npm run build --silent && node dist/src/cli.js plan examples/half-drop.json --svg docs/assets/hero.svg --html docs/demo.html --json docs/demo.json",
+    "check": "node scripts/check.mjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KanadeK/repeatcut.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KanadeK/repeatcut/issues"
+  },
+  "homepage": "https://github.com/KanadeK/repeatcut#readme",
+  "keywords": [
+    "wallpaper",
+    "pattern-repeat",
+    "half-drop",
+    "cut-list",
+    "cutting-stock",
+    "cli"
+  ],
+  "author": "KanadeK",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "project": "Roll too short",
+  "unit": "cm",
+  "roll": {
+    "width": 52,
+    "length": 250,
+    "available": 4,
+    "headAllowance": 0
+  },
+  "pattern": {
+    "match": "random"
+  },
+  "trim": {
+    "top": 5,
+    "bottom": 5
+  },
+  "walls": [
+    {
+      "id": "too-tall",
+      "width": 104,
+      "height": 250
+    }
+  ]
+}

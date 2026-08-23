@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "0.1.0",
+  "project": "Botanical half-drop wall",
+  "unit": "cm",
+  "match": "half_drop",
+  "repeatUm": 640000,
+  "status": "ready",
+  "summary": {
+    "strips": 9,
+    "rollsNeeded": 3,
+    "rollsAvailable": 3,
+    "rollsShort": 0,
+    "totalRollLengthUm": 30000000,
+    "cutMaterialUm": 23040000,
+    "headWasteUm": 1920000,
+    "alignmentWasteUm": 640000,
+    "reusableTailUm": 4400000,
+    "utilizationPercent": 76.8,
+    "optimal": true,
+    "strategy": "exact-pattern-dp"
+  },
+  "assumptions": [
+    "Each wall entry is one full rectangular run; doors and windows are not subtracted.",
+    "Patterned drops are rounded up to a whole vertical repeat before packing.",
+    "All rolls are assumed to share one dye batch and the configured dimensions.",
+    "Head allowance is consumed on every roll before the first planned cut.",
+    "Check the physical roll label and reference motif before cutting.",
+    "Roll count is optimal within this rectangular, phase-aware model."
+  ],
+  "issues": [],
+  "walls": [
+    {
+      "id": "north-wall",
+      "widthUm": 4680000,
+      "heightUm": 2400000,
+      "strips": [
+        {
+          "id": "north-wall-01",
+          "wallId": "north-wall",
+          "installIndex": 1,
+          "cutLengthUm": 2560000,
+          "phaseUm": 0
+        },
+        {
+          "id": "north-wall-02",
+          "wallId": "north-wall",
+          "installIndex": 2,
+          "cutLengthUm": 2560000,
+          "phaseUm": 320000
+        },
+        {
+          "id": "north-wall-03",
+          "wallId": "north-wall",
+          "installIndex": 3,
+          "cutLengthUm": 2560000,
+          "phaseUm": 0
+        },
+        {
+          "id": "north-wall-04",
+          "wallId": "north-wall",
+          "installIndex": 4,
+          "cutLengthUm": 2560000,
+          "phaseUm": 320000
+        },
+        {
+          "id": "north-wall-05",
+          "wallId": "north-wall",
+          "installIndex": 5,
+          "cutLengthUm": 2560000,
+          "phaseUm": 0
+        },
+        {
+          "id": "north-wall-06",
+          "wallId": "north-wall",
+          "installIndex": 6,
+          "cutLengthUm": 2560000,
+          "phaseUm": 320000
+        },
+        {
+          "id": "north-wall-07",
+          "wallId": "north-wall",
+          "installIndex": 7,
+          "cutLengthUm": 2560000,
+          "phaseUm": 0
+        },
+        {
+          "id": "north-wall-08",
+          "wallId": "north-wall",
+          "installIndex": 8,
+          "cutLengthUm": 2560000,
+          "phaseUm": 320000
+        },
+        {
+          "id": "north-wall-09",
+          "wallId": "north-wall",
+          "installIndex": 9,
+          "cutLengthUm": 2560000,
+          "phaseUm": 0
+        }
+      ]
+    }
+  ],
+  "rolls": [
+    {
+      "id": "roll-01",
+      "lengthUm": 10000000,
+      "headAllowanceUm": 640000,
+      "cuts": [
+        {
+          "stripId": "north-wall-01",
+          "wallId": "north-wall",
+          "installIndex": 1,
+          "phaseUm": 0,
+          "alignmentBeforeUm": 0,
+          "startUm": 640000,
+          "endUm": 3200000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-02",
+          "wallId": "north-wall",
+          "installIndex": 2,
+          "phaseUm": 320000,
+          "alignmentBeforeUm": 320000,
+          "startUm": 3520000,
+          "endUm": 6080000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-04",
+          "wallId": "north-wall",
+          "installIndex": 4,
+          "phaseUm": 320000,
+          "alignmentBeforeUm": 0,
+          "startUm": 6080000,
+          "endUm": 8640000,
+          "lengthUm": 2560000
+        }
+      ],
+      "usedUm": 8640000,
+      "tailUm": 1360000
+    },
+    {
+      "id": "roll-02",
+      "lengthUm": 10000000,
+      "headAllowanceUm": 640000,
+      "cuts": [
+        {
+          "stripId": "north-wall-03",
+          "wallId": "north-wall",
+          "installIndex": 3,
+          "phaseUm": 0,
+          "alignmentBeforeUm": 0,
+          "startUm": 640000,
+          "endUm": 3200000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-06",
+          "wallId": "north-wall",
+          "installIndex": 6,
+          "phaseUm": 320000,
+          "alignmentBeforeUm": 320000,
+          "startUm": 3520000,
+          "endUm": 6080000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-08",
+          "wallId": "north-wall",
+          "installIndex": 8,
+          "phaseUm": 320000,
+          "alignmentBeforeUm": 0,
+          "startUm": 6080000,
+          "endUm": 8640000,
+          "lengthUm": 2560000
+        }
+      ],
+      "usedUm": 8640000,
+      "tailUm": 1360000
+    },
+    {
+      "id": "roll-03",
+      "lengthUm": 10000000,
+      "headAllowanceUm": 640000,
+      "cuts": [
+        {
+          "stripId": "north-wall-05",
+          "wallId": "north-wall",
+          "installIndex": 5,
+          "phaseUm": 0,
+          "alignmentBeforeUm": 0,
+          "startUm": 640000,
+          "endUm": 3200000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-07",
+          "wallId": "north-wall",
+          "installIndex": 7,
+          "phaseUm": 0,
+          "alignmentBeforeUm": 0,
+          "startUm": 3200000,
+          "endUm": 5760000,
+          "lengthUm": 2560000
+        },
+        {
+          "stripId": "north-wall-09",
+          "wallId": "north-wall",
+          "installIndex": 9,
+          "phaseUm": 0,
+          "alignmentBeforeUm": 0,
+          "startUm": 5760000,
+          "endUm": 8320000,
+          "lengthUm": 2560000
+        }
+      ],
+      "usedUm": 8320000,
+      "tailUm": 1680000
+    }
+  ]
+}
