@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/repeatcut/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/repeatcut/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/KanadeK/repeatcut)](https://github.com/KanadeK/repeatcut/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-14736d.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 RepeatCut turns wall measurements and wallpaper roll data into a numbered installation order and a roll-by-roll cutting map. It runs offline, handles random, straight, and half-drop matches, and makes shortages or impossible drops visible before material is cut.
 
@@ -120,4 +120,4 @@ Read [the planning model](docs/model.md), [architecture](docs/architecture.md), 
 
 ## Contributing
 
-Issues and focused pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). RepeatCut is available under the [MIT License](LICENSE).
+Issues and focused pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). RepeatCut is available under the [MITNC-1.0](LICENSE).

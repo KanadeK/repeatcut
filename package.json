@@ -50,7 +50,7 @@
     "cli"
   ],
   "author": "KanadeK",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/node": "22.20.1",
     "typescript": "7.0.2"
